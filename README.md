@@ -3,24 +3,52 @@
 
 **John Cajas-Guijarro**
 
-Material docente del curso de Matemática Computacional
-para las Ciencias Sociales, orientado al estudio de la
-teoría microeconómica mediante herramientas matemáticas
-y computacionales.
+## Presentación
+
+Este repositorio reúne el material docente desarrollado para el curso de Matemática Computacional para las Ciencias Sociales (2026), orientado al estudio de la teoría microeconómica mediante la integración de herramientas matemáticas y computacionales.
+
+El propósito del curso es combinar la exposición formal de conceptos y modelos económicos con su implementación computacional, facilitando tanto la comprensión de sus fundamentos matemáticos como la exploración de sus propiedades e implicaciones económicas.
+
+El material se organiza en dos componentes complementarios:
+
+- **Presentaciones:** exposición de conceptos, definiciones, resultados matemáticos, demostraciones y ejemplos.
+- **Notebooks:** implementación de los desarrollos matemáticos mediante Python, incluyendo cálculos simbólicos y numéricos, representaciones gráficas, simulaciones y ejercicios interactivos.
 
 ## Material del curso
 
-| Tema | Presentación | Notebook |
-|---|---|---|
-| Tema 01 | [PDF](Tema%2001/MCCS%20-%20Tema%2001.pdf) | [Notebook](Tema%2001/MCCS%20-%20Tema%2001.ipynb) |
-| Tema 02 | [PDF](Tema%2002/MCCS%20-%20Tema%2002.pdf) | [Notebook](Tema%2002/MCCS%20-%20Tema%2002.ipynb) |
-| Tema 03-A | [PDF](Tema%2003/MCCS%20-%20Tema%2003-A.pdf) | [Notebook](Tema%2003/MCCS%20-%20Tema%2003.ipynb) |
-| Tema 03-B | [PDF](Tema%2003/MCCS%20-%20Tema%2003-B.pdf) | [Notebook](Tema%2003/MCCS%20-%20Tema%2003.ipynb) |
-| Tema 04 | [PDF](Tema%2004/MCCS%20-%20Tema%2004.pdf) | [Notebook](Tema%2004/MCCS%20-%20Tema%2004.ipynb) |
-| Tema 05 | [PDF](Tema%2005/MCCS%20-%20Tema%2005.pdf) | [Notebook](Tema%2005/MCCS%20-%20Tema%2005.ipynb) |
+| Tema | Contenido | Presentación | Notebook |
+|:---:|---|:---:|:---:|
+| 01 | Preferencias y utilidad | [PDF](Tema%2001/MCCS%20-%20Tema%2001.pdf) | [Notebook](Tema%2001/MCCS%20-%20Tema%2001.ipynb) |
+| 02 | Elección del consumidor y demanda | [PDF](Tema%2002/MCCS%20-%20Tema%2002.pdf) | [Notebook](Tema%2002/MCCS%20-%20Tema%2002.ipynb) |
+| 03-A | Optimización matemática | [PDF](Tema%2003/MCCS%20-%20Tema%2003-A.pdf) | [Notebook](Tema%2003/MCCS%20-%20Tema%2003.ipynb) |
+| 03-B | Maximización de la utilidad | [PDF](Tema%2003/MCCS%20-%20Tema%2003-B.pdf) | [Notebook](Tema%2003/MCCS%20-%20Tema%2003.ipynb) |
+| 04 | Teoría de la producción | [PDF](Tema%2004/MCCS%20-%20Tema%2004.pdf) | [Notebook](Tema%2004/MCCS%20-%20Tema%2004.ipynb) |
+| 05 | Equilibrio general | [PDF](Tema%2005/MCCS%20-%20Tema%2005.pdf) | [Notebook](Tema%2005/MCCS%20-%20Tema%2005.ipynb) |
 
-## Uso del material
+**Nota:** Los temas 03-A y 03-B comparten un mismo notebook.
 
-Las presentaciones se encuentran disponibles en formato PDF.
-Los notebooks han sido desarrollados en Python y Markdown
-y pueden ejecutarse utilizando Jupyter Notebook o Google Colab.
+## Herramientas computacionales
+
+Los notebooks han sido desarrollados en Python y Markdown, incorporando herramientas de cálculo simbólico, cálculo numérico y visualización gráfica. Entre las principales bibliotecas utilizadas se encuentran:
+
+- NumPy
+- SymPy
+- SciPy
+- Matplotlib
+- Plotly
+- ipywidgets
+
+Los notebooks pueden descargarse desde este repositorio y ejecutarse en entornos como Jupyter Notebook o Google Colab.
+
+## Referencia bibliográfica principal
+
+Mas-Colell, A., Whinston, M. D. y Green, J. R. (1995).
+*Microeconomic Theory*. Oxford University Press.
+
+Las referencias bibliográficas específicas y complementarias se incluyen en las respectivas presentaciones.
+
+## Observaciones finales
+
+Este material se comparte con fines académicos y docentes. Aunque ha sido elaborado procurando mantener el rigor matemático y la claridad expositiva, se encuentra sujeto a revisiones, correcciones y futuras ampliaciones.
+
+Se agradecen los comentarios y sugerencias que contribuyan a mejorar su contenido.

@@ -25,6 +25,8 @@ El material se organiza en dos componentes complementarios:
 | 04 | Teoría de la producción | [PDF](Tema%2004/MCCS%20-%20Tema%2004.pdf) | [Notebook](Tema%2004/MCCS%20-%20Tema%2004.ipynb) |
 | 05 | Equilibrio general | [PDF](Tema%2005/MCCS%20-%20Tema%2005.pdf) | [Notebook](Tema%2005/MCCS%20-%20Tema%2005.ipynb) |
 
+Lista de videos en YouTube: https://youtube.com/playlist?list=PLfEXzhfs0fh0&si=X5-EYKnhJlPwz1BL
+
 **Nota:** Los temas 03-A y 03-B comparten un mismo notebook.
 
 ## Herramientas computacionales

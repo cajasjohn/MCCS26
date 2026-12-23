@@ -59,21 +59,14 @@ Se agradecen los comentarios y sugerencias que contribuyan a mejorar su contenid
 Copyright © 2026 John Cajas-Guijarro.
 
 El material original de este repositorio se distribuye bajo
-las siguientes licencias:
-
-- **Presentaciones, figuras originales y contenido explicativo
-  de los notebooks:** [Creative Commons Atribución-NoComercial-
-  CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](LICENSE-CC-BY-NC-SA.md).
-
-- **Código Python original de los notebooks:**
-  [Licencia MIT](LICENSE-MIT.txt).
+[Licencia MIT](LICENSE-MIT.txt).
 
 Se permite la reutilización del material conforme a las
-condiciones de las respectivas licencias.
+condiciones de la respectiva licencia.
 
 Los contenidos de terceros conservan sus correspondientes
 derechos de autor y no quedan cubiertos automáticamente
-por estas licencias.
+por esta licencia.
 
 Se solicita reconocer la autoría y citar este repositorio
 cuando se utilice el material en actividades académicas,

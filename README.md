@@ -5,7 +5,7 @@
 
 ## Presentación
 
-Este repositorio reúne el material docente desarrollado para el curso de Matemática Computacional para las Ciencias Sociales (2026), orientado al estudio de la teoría microeconómica mediante la integración de herramientas matemáticas y computacionales.
+Este repositorio reúne el material docente desarrollado para el curso de Matemática Computacional para las Ciencias Sociales (FLACSO-Ecuador, 2026), orientado al estudio de la teoría de la elección y microeconomía mediante la integración de herramientas matemáticas y computacionales.
 
 El propósito del curso es combinar la exposición formal de conceptos y modelos económicos con su implementación computacional, facilitando tanto la comprensión de sus fundamentos matemáticos como la exploración de sus propiedades e implicaciones económicas.
 

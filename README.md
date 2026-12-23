@@ -76,7 +76,7 @@ docentes o de investigación.
 ## Cómo citar este material
 
 Cajas-Guijarro, J. (2026). *Matemática Computacional para
-las Ciencias Sociales*. Material docente.
+las Ciencias Sociales*. Material docente, FLACSO Ecuador.
 
 https://github.com/cajasjohn/MCCS26
 

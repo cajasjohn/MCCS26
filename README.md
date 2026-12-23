@@ -52,3 +52,38 @@ Las referencias bibliográficas específicas y complementarias se incluyen en la
 Este material se comparte con fines académicos y docentes. Aunque ha sido elaborado procurando mantener el rigor matemático y la claridad expositiva, se encuentra sujeto a revisiones, correcciones y futuras ampliaciones.
 
 Se agradecen los comentarios y sugerencias que contribuyan a mejorar su contenido.
+
+
+## Licencia
+
+Copyright © 2026 John Cajas-Guijarro.
+
+El material original de este repositorio se distribuye bajo
+las siguientes licencias:
+
+- **Presentaciones, figuras originales y contenido explicativo
+  de los notebooks:** [Creative Commons Atribución-NoComercial-
+  CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](LICENSE-CC-BY-NC-SA.md).
+
+- **Código Python original de los notebooks:**
+  [Licencia MIT](LICENSE-MIT.txt).
+
+Se permite la reutilización del material conforme a las
+condiciones de las respectivas licencias.
+
+Los contenidos de terceros conservan sus correspondientes
+derechos de autor y no quedan cubiertos automáticamente
+por estas licencias.
+
+Se solicita reconocer la autoría y citar este repositorio
+cuando se utilice el material en actividades académicas,
+docentes o de investigación.
+
+
+## Cómo citar este material
+
+Cajas-Guijarro, J. (2026). *Matemática Computacional para
+las Ciencias Sociales*. Material docente.
+
+https://github.com/cajasjohn/MCCS26
+
